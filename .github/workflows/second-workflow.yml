@@ -1,11 +1,13 @@
 name: Second Workflow
-on: push
+on: 
+  push:
+  workflow_dispatch:
 jobs:
   hello-job:
     runs-on: ubuntu-latest
     steps:
       - name: "Welcome to the second workflow"
-        run: echo "This is the second workflow triggered by a push event."
+        run: echo "This is the second workflow triggered by a push event. it is easy to work with GitHub Actions. if you like this workflow, please give it a star on GitHub. Thank you!"
 
   bye-job:
     runs-on: ubuntu-latest
