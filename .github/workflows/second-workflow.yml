@@ -11,4 +11,4 @@ jobs:
     runs-on: ubuntu-latest
     steps: 
       - name: "Bye"
-        run: echo "Goodbye, World! We are done with the second workflow."
+        run: echo "Goodbye, World! We are done with the second workflow. if you like this workflow, please give it a star on GitHub. Thank you!"
