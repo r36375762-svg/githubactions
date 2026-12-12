@@ -1,8 +1,7 @@
 
 name: Jobs Test
 
-on:
-  push:
+on: push
 
 jobs:
   validate-html:
