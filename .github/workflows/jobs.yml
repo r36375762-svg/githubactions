@@ -1,7 +1,12 @@
 
 name: Jobs Test
 
-on: push
+on:
+    workflow_run:
+        workflows: [First WorkFlow]
+        types:
+            - completed
+
 
 jobs:
   validate-html:
