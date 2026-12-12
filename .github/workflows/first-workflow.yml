@@ -6,6 +6,6 @@ jobs:
     steps:
       - name: Hello Github Action
         run: echo "Hello this is first workglow in git hub action my world"
-      - name: Bye Github Action
-        run: echo "Bye git hub action"
+      - name: fail job intentialy Github Action
+        run: exit 1
         
