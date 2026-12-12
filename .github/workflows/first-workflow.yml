@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Hello Github Action
-        run: echo "Hello this is first workglow in git hub action my world is very good and easy to work with git hub action. if you like this workflow, please give it a star on GitHub. Thank you!"
+        run: echo "Hello this is first workglow in git hub action my world"
       - name: Bye Github Action
         run: echo "Bye git hub action"
         
